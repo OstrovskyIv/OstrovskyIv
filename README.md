@@ -1,69 +1,72 @@
-<div align="center">
-
 # Hi 👋, I'm Ivan Ostrovsky
-### 🚀 Frontend Developer
 
-</div>
+### Frontend Developer — Vue 3 • Nuxt 3 • TypeScript
+
+<details open>
+<summary><strong>[ EN ] ABOUT ME</strong></summary>
+
+<br>
+
+Frontend Developer with **1+ year of hands-on experience** in commercial development, production internships, and freelance delivery. I specialize in building fast, responsive, and maintainable web applications with clean architecture.
+
+* **Core Stack:** Vue 3 (Composition API), Nuxt 3, TypeScript, JavaScript (ES6+), Pinia, Tailwind CSS
+* **Architecture & Practices:** Feature-Sliced Design (FSD), modular component architecture, client-side security, performance optimization
+* **Data & Integrations:** REST API, WebSockets, Telegram Mini Apps SDK, ECharts, D3.js
+* **Team & Delivery:** Experienced with Git workflows, Docker, CI/CD (GitHub Actions), and turning Figma designs into production-ready interfaces
+
+Open to **Junior Frontend Developer** roles, internships, and interesting web projects.
+
+</details>
+
+<details>
+<summary><strong>[ RU ] ОБО МНЕ</strong></summary>
+
+<br>
+
+Frontend-разработчик с **опытом более года** в коммерческой разработке, производственных стажировках и фрилансе. Специализируюсь на создании быстрых, адаптивных и масштабируемых веб-приложений с чистой архитектурой.
+
+* **Основной стек:** Vue 3 (Composition API), Nuxt 3, TypeScript, JavaScript (ES6+), Pinia, Tailwind CSS
+* **Архитектура и подход:** Feature-Sliced Design (FSD), чистая компонентная структура, безопасность клиентской части, оптимизация загрузки
+* **Интеграции и графика:** REST API, WebSockets, Telegram Mini Apps SDK, ECharts, D3.js
+* **Инструменты и деплой:** уверенная работа с Git, Docker, CI/CD (GitHub Actions) и адаптивная вёрстка по макетам Figma
+
+Открыт к предложениям на позицию **Junior Frontend Developer**, стажировкам и интересным задачам.
+
+</details>
 
 ---
 
-## 👋 About Me
+## 🛠 Tech Stack
 
-Hi! I'm a frontend developer with over 1.5 years of experience. I specialize in building modern, scalable web applications with clean and well-structured architecture.
+### Frontend
+![Vue.js](https://shields.io)
+![Nuxt 3](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![Pinia](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
 
-**Core stack:** Vue, TypeScript, Tailwind CSS  
-**Additional:** JavaScript, HTML, CSS
+### Data Visualization & Backend Basics
+![ECharts](https://shields.io)
+![D3.js](https://shields.io)
+![Node.js](https://shields.io)
+![Express](https://shields.io)
+![PostgreSQL](https://shields.io)
 
-I apply FSD (Feature-Sliced Design), component-based and modular architecture approaches to maintain a clean and logical project structure.
-
-I have participated in hackathons, startups, and team projects. I learn quickly and adapt easily to new technologies and challenges.
-
-Experienced with Docker and application deployment (Render).  
-Familiar with basic backend development (Node.js, Java, Go).
-
-I also develop websites and web applications for clients.  
-Open to new opportunities and professional communication.
-
----
-
-## 🗂️ Tech Stack
-
-### ⚒️ Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebStorm-000000?style=flat&logo=webstorm&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellij-idea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat&logo=github&logoColor=white" />
-</p>
-
-### 🎨 Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-</p>
-
-### ⚙️ Backend (Basic)
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" />
-</p>
+### Tools & DevOps
+![Git](https://shields.io)
+![Docker](https://shields.io)
+![Vite](https://shields.io)
+![Figma](https://shields.io)
+![WebStorm](https://shields.io)
 
 ---
 
 ## 📬 Let's Connect
-<p align="center">
-  <a href="https://t.me/Bambuk_lov">
-    <img src="https://img.icons8.com/color/48/telegram-app--v1.png" width="45"/>
-  </a>
-  <a href="mailto:ostrovskyiml@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" width="45"/>
-  </a>
-</p>
+
+[![Portfolio](https://shields.io)](https://github.io)
+[![Telegram](https://shields.io)](https://t.me)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Gmail](https://shields.io)](mailto:ostrovskyiml@gmail.com)
